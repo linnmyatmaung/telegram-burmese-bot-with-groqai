@@ -1,0 +1,25 @@
+
+```text
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.pytest_cache/
+
+# Virtual envs
+venv/
+env/
+.venv/
+
+# IDEs
+.vscode/
+.idea/
+
+# Secrets & data
+.env
+personal.json
+memory_short.json
+
+# Logs
+*.log
